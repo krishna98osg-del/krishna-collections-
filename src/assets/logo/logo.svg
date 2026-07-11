@@ -1,0 +1,26 @@
+<svg width="220" height="64" viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krishna Collections logo">
+  <defs>
+    <linearGradient id="kc-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4C766" />
+      <stop offset="55%" stop-color="#C9A227" />
+      <stop offset="100%" stop-color="#8F7318" />
+    </linearGradient>
+  </defs>
+
+  <!-- Monogram: a peacock-feather inspired "K" motif, blush + gold -->
+  <g transform="translate(2,6)">
+    <path d="M6 0 V52" stroke="url(#kc-gold)" stroke-width="3" stroke-linecap="round" />
+    <path d="M6 26 L30 0" stroke="url(#kc-gold)" stroke-width="3" stroke-linecap="round" fill="none" />
+    <path d="M6 26 L30 52" stroke="#F2D9DD" stroke-width="3" stroke-linecap="round" fill="none" />
+    <circle cx="30" cy="0" r="3" fill="#F2D9DD" />
+    <circle cx="30" cy="52" r="3" fill="url(#kc-gold)" />
+  </g>
+
+  <!-- Wordmark -->
+  <text x="46" y="34" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="26" fill="#1B1512">
+    Krishna
+  </text>
+  <text x="46" y="56" font-family="'Jost', Arial, sans-serif" font-size="11" letter-spacing="4" fill="#C9A227">
+    COLLECTIONS
+  </text>
+</svg>

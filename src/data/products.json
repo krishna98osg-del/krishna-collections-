@@ -1,0 +1,1452 @@
+[
+  {
+    "id": 1,
+    "slug": "banarasi-maroon-01",
+    "name": "Anaya Zari Woven Saree",
+    "category": "Banarasi",
+    "color": "Maroon",
+    "description": "A zari woven saree in rich maroon, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 2999,
+    "discountPercent": 0,
+    "finalPrice": 2999,
+    "rating": 3.8,
+    "reviewCount": 12,
+    "fabric": "Zari Woven",
+    "colors": [
+      "Maroon",
+      "Blush Pink",
+      "Wine"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-01.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "slug": "silk-emerald-02",
+    "name": "Ishita Mysore Silk Saree",
+    "category": "Silk",
+    "color": "Emerald",
+    "description": "A mysore silk saree in rich emerald, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3136,
+    "discountPercent": 10,
+    "finalPrice": 2822,
+    "rating": 3.9,
+    "reviewCount": 19,
+    "fabric": "Mysore Silk",
+    "colors": [
+      "Emerald",
+      "Ivory",
+      "Peacock Teal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-02.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "slug": "cotton-midnight-blue-03",
+    "name": "Meera Mulmul Saree",
+    "category": "Cotton",
+    "color": "Midnight Blue",
+    "description": "A mulmul saree in rich midnight blue, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3273,
+    "discountPercent": 15,
+    "finalPrice": 2782,
+    "rating": 4,
+    "reviewCount": 26,
+    "fabric": "Mulmul",
+    "colors": [
+      "Midnight Blue",
+      "Mustard",
+      "Coral"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-03.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "slug": "bridal-blush-pink-04",
+    "name": "Kavya Royal Maroon Saree",
+    "category": "Bridal",
+    "color": "Blush Pink",
+    "description": "A royal maroon saree in rich blush pink, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3410,
+    "discountPercent": 20,
+    "finalPrice": 2728,
+    "rating": 4.1,
+    "reviewCount": 33,
+    "fabric": "Royal Maroon",
+    "colors": [
+      "Blush Pink",
+      "Wine",
+      "Champagne Gold"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-04.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "slug": "designer-ivory-05",
+    "name": "Aaradhya Fusion Weave Saree",
+    "category": "Designer",
+    "color": "Ivory",
+    "description": "A fusion weave saree in rich ivory, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3547,
+    "discountPercent": 25,
+    "finalPrice": 2660,
+    "rating": 4.2,
+    "reviewCount": 40,
+    "fabric": "Fusion Weave",
+    "colors": [
+      "Ivory",
+      "Peacock Teal",
+      "Rani Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-05.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "slug": "party-wear-mustard-06",
+    "name": "Saanvi Shimmer Georgette Saree",
+    "category": "Party Wear",
+    "color": "Mustard",
+    "description": "A shimmer georgette saree in rich mustard, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3684,
+    "discountPercent": 30,
+    "finalPrice": 2579,
+    "rating": 4.3,
+    "reviewCount": 47,
+    "fabric": "Shimmer Georgette",
+    "colors": [
+      "Mustard",
+      "Coral",
+      "Charcoal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-06.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "slug": "festive-wine-07",
+    "name": "Riya Temple Border Saree",
+    "category": "Festive",
+    "color": "Wine",
+    "description": "A temple border saree in rich wine, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3821,
+    "discountPercent": 0,
+    "finalPrice": 3821,
+    "rating": 4.4,
+    "reviewCount": 54,
+    "fabric": "Temple Border",
+    "colors": [
+      "Wine",
+      "Champagne Gold",
+      "Olive"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-07.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "slug": "banarasi-peacock-teal-08",
+    "name": "Diya Kadhwa Weave Saree",
+    "category": "Banarasi",
+    "color": "Peacock Teal",
+    "description": "A kadhwa weave saree in rich peacock teal, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 3958,
+    "discountPercent": 10,
+    "finalPrice": 3562,
+    "rating": 4.5,
+    "reviewCount": 61,
+    "fabric": "Kadhwa Weave",
+    "colors": [
+      "Peacock Teal",
+      "Rani Pink",
+      "Sapphire"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-08.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "slug": "silk-coral-09",
+    "name": "Pari Raw Silk Saree",
+    "category": "Silk",
+    "color": "Coral",
+    "description": "A raw silk saree in rich coral, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4095,
+    "discountPercent": 15,
+    "finalPrice": 3481,
+    "rating": 4.6,
+    "reviewCount": 68,
+    "fabric": "Raw Silk",
+    "colors": [
+      "Coral",
+      "Charcoal",
+      "Rust"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-09.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "slug": "cotton-champagne-gold-10",
+    "name": "Anika Khadi Saree",
+    "category": "Cotton",
+    "color": "Champagne Gold",
+    "description": "A khadi saree in rich champagne gold, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4232,
+    "discountPercent": 20,
+    "finalPrice": 3386,
+    "rating": 4.7,
+    "reviewCount": 75,
+    "fabric": "Khadi",
+    "colors": [
+      "Champagne Gold",
+      "Olive",
+      "Maroon"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-10.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "slug": "bridal-rani-pink-11",
+    "name": "Vedika Bridal Zari Saree",
+    "category": "Bridal",
+    "color": "Rani Pink",
+    "description": "A bridal zari saree in rich rani pink, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4369,
+    "discountPercent": 25,
+    "finalPrice": 3277,
+    "rating": 4.8,
+    "reviewCount": 82,
+    "fabric": "Bridal Zari",
+    "colors": [
+      "Rani Pink",
+      "Sapphire",
+      "Emerald"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-11.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "slug": "designer-charcoal-12",
+    "name": "Myra Georgette Drape Saree",
+    "category": "Designer",
+    "color": "Charcoal",
+    "description": "A georgette drape saree in rich charcoal, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4506,
+    "discountPercent": 30,
+    "finalPrice": 3154,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "fabric": "Georgette Drape",
+    "colors": [
+      "Charcoal",
+      "Rust",
+      "Midnight Blue"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-12.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "slug": "party-wear-olive-13",
+    "name": "Kiara Satin Finish Saree",
+    "category": "Party Wear",
+    "color": "Olive",
+    "description": "A satin finish saree in rich olive, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4643,
+    "discountPercent": 0,
+    "finalPrice": 4643,
+    "rating": 3.8,
+    "reviewCount": 96,
+    "fabric": "Satin Finish",
+    "colors": [
+      "Olive",
+      "Maroon",
+      "Blush Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-13.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "slug": "festive-sapphire-14",
+    "name": "Navya Gold Butta Saree",
+    "category": "Festive",
+    "color": "Sapphire",
+    "description": "A gold butta saree in rich sapphire, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4780,
+    "discountPercent": 10,
+    "finalPrice": 4302,
+    "rating": 3.9,
+    "reviewCount": 103,
+    "fabric": "Gold Butta",
+    "colors": [
+      "Sapphire",
+      "Emerald",
+      "Ivory"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-14.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "slug": "banarasi-rust-15",
+    "name": "Aisha Handloom Saree",
+    "category": "Banarasi",
+    "color": "Rust",
+    "description": "A handloom saree in rich rust, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 4917,
+    "discountPercent": 15,
+    "finalPrice": 4179,
+    "rating": 4,
+    "reviewCount": 110,
+    "fabric": "Handloom",
+    "colors": [
+      "Rust",
+      "Midnight Blue",
+      "Mustard"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-15.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "slug": "silk-maroon-16",
+    "name": "Zara Kanjivaram Saree",
+    "category": "Silk",
+    "color": "Maroon",
+    "description": "A kanjivaram saree in rich maroon, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5054,
+    "discountPercent": 20,
+    "finalPrice": 4043,
+    "rating": 4.1,
+    "reviewCount": 117,
+    "fabric": "Kanjivaram",
+    "colors": [
+      "Maroon",
+      "Blush Pink",
+      "Wine"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-16.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "slug": "cotton-emerald-17",
+    "name": "Tara Chanderi Cotton Saree",
+    "category": "Cotton",
+    "color": "Emerald",
+    "description": "A chanderi cotton saree in rich emerald, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5191,
+    "discountPercent": 25,
+    "finalPrice": 3893,
+    "rating": 4.2,
+    "reviewCount": 124,
+    "fabric": "Chanderi Cotton",
+    "colors": [
+      "Emerald",
+      "Ivory",
+      "Peacock Teal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-17.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "slug": "bridal-midnight-blue-18",
+    "name": "Ira Heavy Zardozi Saree",
+    "category": "Bridal",
+    "color": "Midnight Blue",
+    "description": "A heavy zardozi saree in rich midnight blue, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5328,
+    "discountPercent": 30,
+    "finalPrice": 3730,
+    "rating": 4.3,
+    "reviewCount": 131,
+    "fabric": "Heavy Zardozi",
+    "colors": [
+      "Midnight Blue",
+      "Mustard",
+      "Coral"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-18.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 19,
+    "slug": "designer-blush-pink-19",
+    "name": "Amaira Contemporary Print Saree",
+    "category": "Designer",
+    "color": "Blush Pink",
+    "description": "A contemporary print saree in rich blush pink, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5465,
+    "discountPercent": 0,
+    "finalPrice": 5465,
+    "rating": 4.4,
+    "reviewCount": 138,
+    "fabric": "Contemporary Print",
+    "colors": [
+      "Blush Pink",
+      "Wine",
+      "Champagne Gold"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-19.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "slug": "party-wear-ivory-20",
+    "name": "Rhea Crepe Drape Saree",
+    "category": "Party Wear",
+    "color": "Ivory",
+    "description": "A crepe drape saree in rich ivory, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5602,
+    "discountPercent": 10,
+    "finalPrice": 5042,
+    "rating": 4.5,
+    "reviewCount": 145,
+    "fabric": "Crepe Drape",
+    "colors": [
+      "Ivory",
+      "Peacock Teal",
+      "Rani Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-20.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 21,
+    "slug": "festive-mustard-21",
+    "name": "Anaya Festive Zari Saree",
+    "category": "Festive",
+    "color": "Mustard",
+    "description": "A festive zari saree in rich mustard, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5739,
+    "discountPercent": 15,
+    "finalPrice": 4878,
+    "rating": 4.6,
+    "reviewCount": 152,
+    "fabric": "Festive Zari",
+    "colors": [
+      "Mustard",
+      "Coral",
+      "Charcoal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-21.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 22,
+    "slug": "banarasi-wine-22",
+    "name": "Ishita Katan Silk Saree",
+    "category": "Banarasi",
+    "color": "Wine",
+    "description": "A katan silk saree in rich wine, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 5876,
+    "discountPercent": 20,
+    "finalPrice": 4701,
+    "rating": 4.7,
+    "reviewCount": 159,
+    "fabric": "Katan Silk",
+    "colors": [
+      "Wine",
+      "Champagne Gold",
+      "Olive"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-22.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 23,
+    "slug": "silk-peacock-teal-23",
+    "name": "Meera Tussar Silk Saree",
+    "category": "Silk",
+    "color": "Peacock Teal",
+    "description": "A tussar silk saree in rich peacock teal, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6013,
+    "discountPercent": 25,
+    "finalPrice": 4510,
+    "rating": 4.8,
+    "reviewCount": 166,
+    "fabric": "Tussar Silk",
+    "colors": [
+      "Peacock Teal",
+      "Rani Pink",
+      "Sapphire"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-23.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 24,
+    "slug": "cotton-coral-24",
+    "name": "Kavya Ikat Cotton Saree",
+    "category": "Cotton",
+    "color": "Coral",
+    "description": "A ikat cotton saree in rich coral, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6150,
+    "discountPercent": 30,
+    "finalPrice": 4305,
+    "rating": 4.9,
+    "reviewCount": 173,
+    "fabric": "Ikat Cotton",
+    "colors": [
+      "Coral",
+      "Charcoal",
+      "Rust"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-24.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 25,
+    "slug": "bridal-champagne-gold-25",
+    "name": "Aaradhya Regal Gold Saree",
+    "category": "Bridal",
+    "color": "Champagne Gold",
+    "description": "A regal gold saree in rich champagne gold, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6287,
+    "discountPercent": 0,
+    "finalPrice": 6287,
+    "rating": 3.8,
+    "reviewCount": 180,
+    "fabric": "Regal Gold",
+    "colors": [
+      "Champagne Gold",
+      "Olive",
+      "Maroon"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-25.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 26,
+    "slug": "designer-rani-pink-26",
+    "name": "Saanvi Sequin Work Saree",
+    "category": "Designer",
+    "color": "Rani Pink",
+    "description": "A sequin work saree in rich rani pink, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6424,
+    "discountPercent": 10,
+    "finalPrice": 5782,
+    "rating": 3.9,
+    "reviewCount": 187,
+    "fabric": "Sequin Work",
+    "colors": [
+      "Rani Pink",
+      "Sapphire",
+      "Emerald"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-26.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 27,
+    "slug": "party-wear-charcoal-27",
+    "name": "Riya Sequinned Net Saree",
+    "category": "Party Wear",
+    "color": "Charcoal",
+    "description": "A sequinned net saree in rich charcoal, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6561,
+    "discountPercent": 15,
+    "finalPrice": 5577,
+    "rating": 4,
+    "reviewCount": 194,
+    "fabric": "Sequinned Net",
+    "colors": [
+      "Charcoal",
+      "Rust",
+      "Midnight Blue"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-27.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 28,
+    "slug": "festive-olive-28",
+    "name": "Diya Traditional Motif Saree",
+    "category": "Festive",
+    "color": "Olive",
+    "description": "A traditional motif saree in rich olive, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6698,
+    "discountPercent": 20,
+    "finalPrice": 5358,
+    "rating": 4.1,
+    "reviewCount": 201,
+    "fabric": "Traditional Motif",
+    "colors": [
+      "Olive",
+      "Maroon",
+      "Blush Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-28.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 29,
+    "slug": "banarasi-sapphire-29",
+    "name": "Pari Meenakari Border Saree",
+    "category": "Banarasi",
+    "color": "Sapphire",
+    "description": "A meenakari border saree in rich sapphire, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6835,
+    "discountPercent": 25,
+    "finalPrice": 5126,
+    "rating": 4.2,
+    "reviewCount": 208,
+    "fabric": "Meenakari Border",
+    "colors": [
+      "Sapphire",
+      "Emerald",
+      "Ivory"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-29.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 30,
+    "slug": "silk-rust-30",
+    "name": "Anika Art Silk Saree",
+    "category": "Silk",
+    "color": "Rust",
+    "description": "A art silk saree in rich rust, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 6972,
+    "discountPercent": 30,
+    "finalPrice": 4880,
+    "rating": 4.3,
+    "reviewCount": 215,
+    "fabric": "Art Silk",
+    "colors": [
+      "Rust",
+      "Midnight Blue",
+      "Mustard"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-30.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 31,
+    "slug": "cotton-maroon-31",
+    "name": "Vedika Handblock Cotton Saree",
+    "category": "Cotton",
+    "color": "Maroon",
+    "description": "A handblock cotton saree in rich maroon, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7109,
+    "discountPercent": 0,
+    "finalPrice": 7109,
+    "rating": 4.4,
+    "reviewCount": 222,
+    "fabric": "Handblock Cotton",
+    "colors": [
+      "Maroon",
+      "Blush Pink",
+      "Wine"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-31.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "slug": "bridal-emerald-32",
+    "name": "Myra Kundan Work Saree",
+    "category": "Bridal",
+    "color": "Emerald",
+    "description": "A kundan work saree in rich emerald, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7246,
+    "discountPercent": 10,
+    "finalPrice": 6521,
+    "rating": 4.5,
+    "reviewCount": 229,
+    "fabric": "Kundan Work",
+    "colors": [
+      "Emerald",
+      "Ivory",
+      "Peacock Teal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-32.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 33,
+    "slug": "designer-midnight-blue-33",
+    "name": "Kiara Organza Layer Saree",
+    "category": "Designer",
+    "color": "Midnight Blue",
+    "description": "A organza layer saree in rich midnight blue, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7383,
+    "discountPercent": 15,
+    "finalPrice": 6276,
+    "rating": 4.6,
+    "reviewCount": 236,
+    "fabric": "Organza Layer",
+    "colors": [
+      "Midnight Blue",
+      "Mustard",
+      "Coral"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-33.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 34,
+    "slug": "party-wear-blush-pink-34",
+    "name": "Navya Chiffon Flow Saree",
+    "category": "Party Wear",
+    "color": "Blush Pink",
+    "description": "A chiffon flow saree in rich blush pink, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7520,
+    "discountPercent": 20,
+    "finalPrice": 6016,
+    "rating": 4.7,
+    "reviewCount": 243,
+    "fabric": "Chiffon Flow",
+    "colors": [
+      "Blush Pink",
+      "Wine",
+      "Champagne Gold"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-34.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 35,
+    "slug": "festive-ivory-35",
+    "name": "Aisha Ceremonial Weave Saree",
+    "category": "Festive",
+    "color": "Ivory",
+    "description": "A ceremonial weave saree in rich ivory, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7657,
+    "discountPercent": 25,
+    "finalPrice": 5743,
+    "rating": 4.8,
+    "reviewCount": 250,
+    "fabric": "Ceremonial Weave",
+    "colors": [
+      "Ivory",
+      "Peacock Teal",
+      "Rani Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-35.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 36,
+    "slug": "banarasi-mustard-36",
+    "name": "Zara Zari Woven Saree",
+    "category": "Banarasi",
+    "color": "Mustard",
+    "description": "A zari woven saree in rich mustard, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7794,
+    "discountPercent": 30,
+    "finalPrice": 5456,
+    "rating": 4.9,
+    "reviewCount": 17,
+    "fabric": "Zari Woven",
+    "colors": [
+      "Mustard",
+      "Coral",
+      "Charcoal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-36.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 37,
+    "slug": "silk-wine-37",
+    "name": "Tara Mysore Silk Saree",
+    "category": "Silk",
+    "color": "Wine",
+    "description": "A mysore silk saree in rich wine, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 7931,
+    "discountPercent": 0,
+    "finalPrice": 7931,
+    "rating": 3.8,
+    "reviewCount": 24,
+    "fabric": "Mysore Silk",
+    "colors": [
+      "Wine",
+      "Champagne Gold",
+      "Olive"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-37.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 38,
+    "slug": "cotton-peacock-teal-38",
+    "name": "Ira Mulmul Saree",
+    "category": "Cotton",
+    "color": "Peacock Teal",
+    "description": "A mulmul saree in rich peacock teal, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8068,
+    "discountPercent": 10,
+    "finalPrice": 7261,
+    "rating": 3.9,
+    "reviewCount": 31,
+    "fabric": "Mulmul",
+    "colors": [
+      "Peacock Teal",
+      "Rani Pink",
+      "Sapphire"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-38.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 39,
+    "slug": "bridal-coral-39",
+    "name": "Amaira Royal Maroon Saree",
+    "category": "Bridal",
+    "color": "Coral",
+    "description": "A royal maroon saree in rich coral, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8205,
+    "discountPercent": 15,
+    "finalPrice": 6974,
+    "rating": 4,
+    "reviewCount": 38,
+    "fabric": "Royal Maroon",
+    "colors": [
+      "Coral",
+      "Charcoal",
+      "Rust"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-39.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 40,
+    "slug": "designer-champagne-gold-40",
+    "name": "Rhea Fusion Weave Saree",
+    "category": "Designer",
+    "color": "Champagne Gold",
+    "description": "A fusion weave saree in rich champagne gold, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8342,
+    "discountPercent": 20,
+    "finalPrice": 6674,
+    "rating": 4.1,
+    "reviewCount": 45,
+    "fabric": "Fusion Weave",
+    "colors": [
+      "Champagne Gold",
+      "Olive",
+      "Maroon"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-40.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 41,
+    "slug": "party-wear-rani-pink-41",
+    "name": "Anaya Shimmer Georgette Saree",
+    "category": "Party Wear",
+    "color": "Rani Pink",
+    "description": "A shimmer georgette saree in rich rani pink, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8479,
+    "discountPercent": 25,
+    "finalPrice": 6359,
+    "rating": 4.2,
+    "reviewCount": 52,
+    "fabric": "Shimmer Georgette",
+    "colors": [
+      "Rani Pink",
+      "Sapphire",
+      "Emerald"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-41.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": true,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 42,
+    "slug": "festive-charcoal-42",
+    "name": "Ishita Temple Border Saree",
+    "category": "Festive",
+    "color": "Charcoal",
+    "description": "A temple border saree in rich charcoal, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8616,
+    "discountPercent": 30,
+    "finalPrice": 6031,
+    "rating": 4.3,
+    "reviewCount": 59,
+    "fabric": "Temple Border",
+    "colors": [
+      "Charcoal",
+      "Rust",
+      "Midnight Blue"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-42.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 43,
+    "slug": "banarasi-olive-43",
+    "name": "Meera Kadhwa Weave Saree",
+    "category": "Banarasi",
+    "color": "Olive",
+    "description": "A kadhwa weave saree in rich olive, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8753,
+    "discountPercent": 0,
+    "finalPrice": 8753,
+    "rating": 4.4,
+    "reviewCount": 66,
+    "fabric": "Kadhwa Weave",
+    "colors": [
+      "Olive",
+      "Maroon",
+      "Blush Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-43.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 44,
+    "slug": "silk-sapphire-44",
+    "name": "Kavya Raw Silk Saree",
+    "category": "Silk",
+    "color": "Sapphire",
+    "description": "A raw silk saree in rich sapphire, handpicked from our silk collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 8890,
+    "discountPercent": 10,
+    "finalPrice": 8001,
+    "rating": 4.5,
+    "reviewCount": 73,
+    "fabric": "Raw Silk",
+    "colors": [
+      "Sapphire",
+      "Emerald",
+      "Ivory"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-44.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 45,
+    "slug": "cotton-rust-45",
+    "name": "Aaradhya Khadi Saree",
+    "category": "Cotton",
+    "color": "Rust",
+    "description": "A khadi saree in rich rust, handpicked from our cotton collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9027,
+    "discountPercent": 15,
+    "finalPrice": 7673,
+    "rating": 4.6,
+    "reviewCount": 80,
+    "fabric": "Khadi",
+    "colors": [
+      "Rust",
+      "Midnight Blue",
+      "Mustard"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-45.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 46,
+    "slug": "bridal-maroon-46",
+    "name": "Saanvi Bridal Zari Saree",
+    "category": "Bridal",
+    "color": "Maroon",
+    "description": "A bridal zari saree in rich maroon, handpicked from our bridal collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9164,
+    "discountPercent": 20,
+    "finalPrice": 7331,
+    "rating": 4.7,
+    "reviewCount": 87,
+    "fabric": "Bridal Zari",
+    "colors": [
+      "Maroon",
+      "Blush Pink",
+      "Wine"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-46.jpg"
+    ],
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 47,
+    "slug": "designer-emerald-47",
+    "name": "Riya Georgette Drape Saree",
+    "category": "Designer",
+    "color": "Emerald",
+    "description": "A georgette drape saree in rich emerald, handpicked from our designer collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9301,
+    "discountPercent": 25,
+    "finalPrice": 6976,
+    "rating": 4.8,
+    "reviewCount": 94,
+    "fabric": "Georgette Drape",
+    "colors": [
+      "Emerald",
+      "Ivory",
+      "Peacock Teal"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-47.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 48,
+    "slug": "party-wear-midnight-blue-48",
+    "name": "Diya Satin Finish Saree",
+    "category": "Party Wear",
+    "color": "Midnight Blue",
+    "description": "A satin finish saree in rich midnight blue, handpicked from our party wear collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9438,
+    "discountPercent": 30,
+    "finalPrice": 6607,
+    "rating": 4.9,
+    "reviewCount": 101,
+    "fabric": "Satin Finish",
+    "colors": [
+      "Midnight Blue",
+      "Mustard",
+      "Coral"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-48.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": true,
+    "inStock": true
+  },
+  {
+    "id": 49,
+    "slug": "festive-blush-pink-49",
+    "name": "Pari Gold Butta Saree",
+    "category": "Festive",
+    "color": "Blush Pink",
+    "description": "A gold butta saree in rich blush pink, handpicked from our festive collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9575,
+    "discountPercent": 0,
+    "finalPrice": 9575,
+    "rating": 3.8,
+    "reviewCount": 108,
+    "fabric": "Gold Butta",
+    "colors": [
+      "Blush Pink",
+      "Wine",
+      "Champagne Gold"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-49.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isFlashSale": false,
+    "inStock": true
+  },
+  {
+    "id": 50,
+    "slug": "banarasi-ivory-50",
+    "name": "Anika Handloom Saree",
+    "category": "Banarasi",
+    "color": "Ivory",
+    "description": "A handloom saree in rich ivory, handpicked from our banarasi collection. Draped in six yards of heritage craft, finished with a matching blouse piece and designed for both grace and comfort.",
+    "price": 9712,
+    "discountPercent": 10,
+    "finalPrice": 8741,
+    "rating": 3.9,
+    "reviewCount": 115,
+    "fabric": "Handloom",
+    "colors": [
+      "Ivory",
+      "Peacock Teal",
+      "Rani Pink"
+    ],
+    "sizes": [
+      "Free Size (with unstitched blouse)"
+    ],
+    "images": [
+      "/assets/images/products/product-50.jpg"
+    ],
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isFlashSale": false,
+    "inStock": true
+  }
+]

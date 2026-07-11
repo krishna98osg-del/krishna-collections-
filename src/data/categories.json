@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Banarasi",
+    "slug": "banarasi",
+    "description": "Zari-woven heritage silks from the ghats of Varanasi",
+    "image": "/assets/images/categories/category-banarasi.jpg"
+  },
+  {
+    "name": "Silk",
+    "slug": "silk",
+    "description": "Kanjivaram, Mysore & Tussar weaves",
+    "image": "/assets/images/categories/category-silk.jpg"
+  },
+  {
+    "name": "Cotton",
+    "slug": "cotton",
+    "description": "Handblock prints & breathable weekday elegance",
+    "image": "/assets/images/categories/category-cotton.jpg"
+  },
+  {
+    "name": "Bridal",
+    "slug": "bridal",
+    "description": "Kundan, zardozi & heavy zari for the big day",
+    "image": "/assets/images/categories/category-bridal.jpg"
+  },
+  {
+    "name": "Designer",
+    "slug": "designer",
+    "description": "Contemporary drapes for the modern woman",
+    "image": "/assets/images/categories/category-designer.jpg"
+  },
+  {
+    "name": "Party Wear",
+    "slug": "party-wear",
+    "description": "Shimmer, sequins & statement evening drapes",
+    "image": "/assets/images/categories/category-party-wear.jpg"
+  },
+  {
+    "name": "Festive",
+    "slug": "festive",
+    "description": "Temple borders & traditional motifs for celebrations",
+    "image": "/assets/images/categories/category-festive.jpg"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "location": "Mumbai",
+    "rating": 5,
+    "text": "The Banarasi saree I ordered for my sister's wedding was even more beautiful in person. The zari work is stunning and the fall of the fabric is perfect.",
+    "image": "/assets/images/testimonials/testimonial-01.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ananya Reddy",
+    "location": "Hyderabad",
+    "rating": 5,
+    "text": "Krishna Collections has become my go-to for festive sarees. The quality always matches the photos, and packaging is very premium.",
+    "image": "/assets/images/testimonials/testimonial-02.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Kavita Nair",
+    "location": "Kochi",
+    "rating": 4,
+    "text": "Loved the Kanjivaram silk saree — rich colour and lovely border. Delivery was quick and the blouse piece was a perfect match.",
+    "image": "/assets/images/testimonials/testimonial-03.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Simran Kaur",
+    "location": "Delhi",
+    "rating": 5,
+    "text": "Bought my bridal saree here and could not be happier. The kundan work is intricate and the customer support helped me pick the right size.",
+    "image": "/assets/images/testimonials/testimonial-04.jpg"
+  }
+]
